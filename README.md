@@ -40,7 +40,7 @@ streamlit run app.py
 
 All of the code is in `app.py`:
 
-| To change | Look for |
+| Section | File Location |
 | --- | --- |
 | Page text and buttons | The top of the file |
 | How content is copied | `copy_shapes_exact` |
