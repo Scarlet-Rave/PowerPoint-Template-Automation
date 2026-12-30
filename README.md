@@ -2,7 +2,7 @@
 
 **This application transfers existing slides into a new PowerPoint template, without manual copying and pasting.**
 
-Upload two files: your existing slides and the template you want to use. The application copies the content, centres it on each slide, and creates a new PowerPoint file for you to download.
+Upload two files: Your existing slides and the template you want to use. The application copies the content, centres it on each slide, and creates a new PowerPoint file for you to download.
 
 I developed this project during my internship.
 
